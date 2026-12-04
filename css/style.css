@@ -5,13 +5,13 @@ body {
 }
 
 header {
-    background-color: blue;
+    background-color: green;
     color: white;
     padding: 20px;
 }
 
 .menu {
-    background-color: #4a8a54;
+    background-color: green;
     height: 300px;
 }
 
@@ -40,7 +40,7 @@ main {
 }
 
 footer {
-    background-color: blue;
+    background-color: green;
     padding: 20px;
 }
 
