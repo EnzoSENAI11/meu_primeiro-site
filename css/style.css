@@ -39,6 +39,28 @@ main {
     min-height: 500px;
 }
 
+main img {
+    display: block;
+    margin-bottom: 20px;
+}
+
+main table {
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+main th,
+main td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+main th {
+    background-color: black;
+    color: white;
+}
+
 footer {
     background-color: black;
     padding: 20px;
@@ -57,26 +79,4 @@ footer a {
     color: white;
     font-size: 30px;
     text-decoration: none;
-}
-
-main img {
-    display: block;
-    margin-bottom: 20px;
-}
-
-main table {
-    border-collapse: collapse;
-    margin-bottom: 20px;
-}
-
-main th,
-main td {
-    border: 1px solid green;
-    padding: 10px;
-    text-align: left;
-}
-
-main th {
-    background-color: green;
-    color: white;
 }
