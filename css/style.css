@@ -58,3 +58,25 @@ footer a {
     font-size: 30px;
     text-decoration: none;
 }
+
+main img {
+    display: block;
+    margin-bottom: 20px;
+}
+
+main table {
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+main th,
+main td {
+    border: 1px solid green;
+    padding: 10px;
+    text-align: left;
+}
+
+main th {
+    background-color: green;
+    color: white;
+}
